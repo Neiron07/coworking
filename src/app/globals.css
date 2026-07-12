@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap&subset=cyrillic");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-paper text-ink font-body;
+}
+
+.blueprint {
+  background-image:
+    linear-gradient(rgba(39, 67, 227, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(39, 67, 227, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.slot {
+  @apply h-10 rounded-md border text-[11px] font-mono transition-colors select-none;
+}
+.slot-free {
+  @apply bg-white border-line text-muted hover:border-cobalt hover:text-cobalt cursor-pointer;
+}
+.slot-busy {
+  @apply bg-coralSoft border-coralSoft text-coral cursor-not-allowed;
+}
+.slot-selected {
+  @apply bg-cobalt border-cobalt text-white;
+}
+.slot-past {
+  @apply bg-paper border-line text-line cursor-not-allowed;
+}
+
+input, select {
+  @apply w-full rounded-xl border border-line bg-white px-4 py-3 text-sm outline-none focus:border-cobalt transition-colors;
+}
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-bold transition-all;
+}
+.btn-primary {
+  @apply bg-cobalt text-white hover:bg-cobaltDark shadow-pop;
+}
+.btn-ghost {
+  @apply bg-white border border-line text-ink hover:border-cobalt;
+}
+.btn-danger {
+  @apply bg-coralSoft text-coral hover:bg-coral hover:text-white;
+}
+.card {
+  @apply bg-card rounded-2xl border border-line shadow-soft;
+}
