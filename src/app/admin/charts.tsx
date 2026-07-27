@@ -60,8 +60,8 @@ export function RevenueBarChart({ data, suffix = " ₸" }: { data: SeriesPoint[]
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label="Выручка по дням">
         {ticks.map((t, i) => (
           <g key={i}>
-            <line x1={PAD_L} x2={W} y1={yFor(t)} y2={yFor(t)} stroke="#D9E0EE" strokeWidth={1} />
-            <text x={0} y={yFor(t) + 3} fontSize={9} fill="#5B6B85" fontFamily="monospace">
+            <line x1={PAD_L} x2={W} y1={yFor(t)} y2={yFor(t)} stroke="#E3DCC8" strokeWidth={1} />
+            <text x={0} y={yFor(t) + 3} fontSize={9} fill="#7C6F58" fontFamily="monospace">
               {t >= 1000 ? `${Math.round(t / 1000)}к` : t}
             </text>
           </g>
@@ -79,7 +79,7 @@ export function RevenueBarChart({ data, suffix = " ₸" }: { data: SeriesPoint[]
                 width={bw}
                 height={barH}
                 rx={3}
-                fill={isHover ? "#1B31B5" : "#2743E3"}
+                fill={isHover ? "#5E4610" : "#7A5C15"}
                 onMouseEnter={() => setHover(i)}
                 onMouseLeave={() => setHover(null)}
               />
@@ -101,7 +101,7 @@ export function RevenueBarChart({ data, suffix = " ₸" }: { data: SeriesPoint[]
             x={PAD_L + i * step + step / 2}
             y={H - 4}
             fontSize={9}
-            fill="#5B6B85"
+            fill="#7C6F58"
             fontFamily="monospace"
             textAnchor={idx === 0 ? "start" : idx === 2 ? "end" : "middle"}
           >
@@ -121,6 +121,7 @@ export function RevenueBarChart({ data, suffix = " ₸" }: { data: SeriesPoint[]
     </div>
   );
 }
+
 
 export function OccupancyLineChart({ data }: { data: SeriesPoint[] }) {
   const [hover, setHover] = useState<number | null>(null);
@@ -154,18 +155,18 @@ export function OccupancyLineChart({ data }: { data: SeriesPoint[] }) {
       >
         {[0, 50, 100].map((t) => (
           <g key={t}>
-            <line x1={PAD_L} x2={W} y1={yFor(t)} y2={yFor(t)} stroke="#D9E0EE" strokeWidth={1} />
-            <text x={0} y={yFor(t) + 3} fontSize={9} fill="#5B6B85" fontFamily="monospace">
+            <line x1={PAD_L} x2={W} y1={yFor(t)} y2={yFor(t)} stroke="#E3DCC8" strokeWidth={1} />
+            <text x={0} y={yFor(t) + 3} fontSize={9} fill="#7C6F58" fontFamily="monospace">
               {t}%
             </text>
           </g>
         ))}
-        <polygon points={areaPoints} fill="#2743E3" opacity={0.1} />
-        <polyline points={points} fill="none" stroke="#2743E3" strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
+        <polygon points={areaPoints} fill="#7A5C15" opacity={0.1} />
+        <polyline points={points} fill="none" stroke="#7A5C15" strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
         {hover !== null && (
           <>
-            <line x1={xFor(hover)} x2={xFor(hover)} y1={PAD_T} y2={PAD_T + innerH} stroke="#2743E3" strokeWidth={1} opacity={0.3} />
-            <circle cx={xFor(hover)} cy={yFor(data[hover].value)} r={4} fill="#2743E3" stroke="#fff" strokeWidth={2} />
+            <line x1={xFor(hover)} x2={xFor(hover)} y1={PAD_T} y2={PAD_T + innerH} stroke="#7A5C15" strokeWidth={1} opacity={0.3} />
+            <circle cx={xFor(hover)} cy={yFor(data[hover].value)} r={4} fill="#7A5C15" stroke="#fff" strokeWidth={2} />
           </>
         )}
         {[0, Math.floor(data.length / 2), data.length - 1].map((i, idx) => (
@@ -174,7 +175,7 @@ export function OccupancyLineChart({ data }: { data: SeriesPoint[] }) {
             x={xFor(i)}
             y={H - 4}
             fontSize={9}
-            fill="#5B6B85"
+            fill="#7C6F58"
             fontFamily="monospace"
             textAnchor={idx === 0 ? "start" : idx === 2 ? "end" : "middle"}
           >

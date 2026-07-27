@@ -5,13 +5,13 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        paper: "#F4F6FB",
+        paper: "#F7F4EC",
         card: "#FFFFFF",
-        ink: "#0B1B33",
-        muted: "#5B6B85",
-        line: "#D9E0EE",
-        cobalt: "#2743E3",
-        cobaltDark: "#1B31B5",
+        ink: "#201A12",
+        muted: "#7C6F58",
+        line: "#E3DCC8",
+        cobalt: "#7A5C15",
+        cobaltDark: "#5E4610",
         mint: "#12A76C",
         mintSoft: "#E2F6EC",
         coral: "#EF4166",
@@ -24,8 +24,8 @@ const config: Config = {
         mono: ["'JetBrains Mono'", "monospace"]
       },
       boxShadow: {
-        soft: "0 8px 30px rgba(11,27,51,0.08)",
-        pop: "0 12px 40px rgba(39,67,227,0.18)"
+        soft: "0 8px 30px rgba(32,26,18,0.08)",
+        pop: "0 12px 40px rgba(122,92,21,0.28)"
       }
     }
   },

@@ -69,8 +69,161 @@ function IconWhatsapp() {
     </svg>
   );
 }
+function IconWifi() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-5 h-5">
+      <path d="M5 12.55a11 11 0 0 1 14.08 0" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M1.42 9a16 16 0 0 1 21.16 0" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M8.53 16.11a6 6 0 0 1 6.95 0" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="12" cy="20" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+function IconCoffee() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-5 h-5">
+      <path d="M18 8h1a4 4 0 0 1 0 8h-1" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8Z" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M6 1v3M10 1v3M14 1v3" strokeLinecap="round" />
+    </svg>
+  );
+}
+function IconPrinter() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-5 h-5">
+      <polyline points="6 9 6 2 18 2 18 9" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="6" y="14" width="12" height="8" />
+    </svg>
+  );
+}
+function IconClock() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-5 h-5">
+      <circle cx="12" cy="12" r="10" />
+      <polyline points="12 6 12 12 16 14" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+function IconPhone() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-4 h-4">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+function IconMail() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-4 h-4">
+      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2Z" strokeLinecap="round" strokeLinejoin="round" />
+      <polyline points="22 6 12 13 2 6" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+function IconInstagram() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-4 h-4">
+      <rect x="2" y="2" width="20" height="20" rx="5" />
+      <path d="M16 11.37a4 4 0 1 1-7.91 1.17A4 4 0 0 1 16 11.37Z" />
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" strokeLinecap="round" />
+    </svg>
+  );
+}
+function IconStar() {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
+      <path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z" />
+    </svg>
+  );
+}
+function IconMenu() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-5 h-5">
+      <line x1="3" y1="6" x2="21" y2="6" strokeLinecap="round" />
+      <line x1="3" y1="12" x2="21" y2="12" strokeLinecap="round" />
+      <line x1="3" y1="18" x2="21" y2="18" strokeLinecap="round" />
+    </svg>
+  );
+}
+function IconClose() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-5 h-5">
+      <line x1="18" y1="6" x2="6" y2="18" strokeLinecap="round" />
+      <line x1="6" y1="6" x2="18" y2="18" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 const WHATSAPP_NUMBER = "77010657700";
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
+const PHONE_MOBILE = { display: "+7 701 065 77 00", tel: "+77010657700" };
+const PHONE_LANDLINE = { display: "+7 (7172) 43-10-35", tel: "+77172431035" };
+const EMAIL = "coworking.team2020@gmail.com";
+const INSTAGRAM = { handle: "@coworking_team.kz", link: "https://instagram.com/coworking_team.kz" };
+const ADDRESS = "Highvill Astana, Block G, просп. Кошкарбаева 10/1, Астана";
+const MAPS_EMBED_SRC = `https://www.google.com/maps?q=${encodeURIComponent(ADDRESS)}&output=embed`;
+const MAPS_DIRECTIONS_LINK = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(ADDRESS)}`;
+const VIRTUAL_TOUR_SRC =
+  "https://www.google.com/maps/embed?pb=!4v1610636663891!6m8!1m7!1sCAoSLEFGMVFpcE9WUXduRWhXU08zME9xZllkaVhTTTdzOFNYeDFlMTJqNS1ycjdH!2m2!1d51.1272797!2d71.4691857!3f120!4f20!5f0.7820865974627469";
+
+const NAV_LINKS = [
+  { href: "#spaces", label: "Пространства" },
+  { href: "#prices", label: "Цены" },
+  { href: "#tour", label: "Тур" },
+  { href: "#reviews", label: "Отзывы" },
+  { href: "#location", label: "Локация" },
+  { href: "#contacts", label: "Контакты" },
+];
+
+const FEATURES = [
+  { icon: <IconWifi />, title: "Wi-Fi и электричество", text: "Быстрый интернет и розетки на каждом рабочем месте" },
+  { icon: <IconCoffee />, title: "Кухня и зона отдыха", text: "Чай, кофе и место, чтобы спокойно перевести дух" },
+  { icon: <IconPrinter />, title: "Печать и сканирование", text: "Принтер и сканер доступны на ресепшене" },
+  { icon: <IconClock />, title: "09:00 – 21:00", text: "Работаем ежедневно, без выходных" },
+];
+
+const REVIEWS_LINK = "https://2gis.kz/astana/firm/70000001040756286/tab/reviews";
+const REVIEWS_RATING = { score: 4.8, ratings: 316, reviews: 122 };
+const REVIEWS = [
+  {
+    name: "Anzhela Aitbayeva",
+    date: "10 октября 2025",
+    text: "Отличное место для организации работы компании до 20-25 человек! Мы проводили семинар в среднем зале — отличная локация, всё есть для комфортной работы. Выражаем благодарность руководству и администратору за оперативность и создание максимально комфортных условий для нашего мероприятия.",
+  },
+  {
+    name: "Жулдызай Карасартова",
+    date: "18 сентября 2024",
+    text: "Идеальное место для тех, кто работает удалённо: удобное расположение, красивый вид из окна, всегда тихо, чисто, высокоскоростной интернет. Очень вежливый персонал! Недавно провели МК с командой — всё прошло отлично. Конференц-залы для МК и бизнес-встреч со всеми удобствами. Советую!",
+  },
+  {
+    name: "Максат Жусупов",
+    date: "25 февраля 2026",
+    text: "Классное пространство для проведения встреч. Администратор вежливая и с пониманием — большой рахмет за доброту и вежливость. Также есть бонусная система, тоже плюс.",
+  },
+  {
+    name: "Галия Шайсултанова",
+    date: "8 октября 2025",
+    text: "Хочу выразить благодарность коворкингу за отличные условия для проведения конференции! Просторное и уютное помещение, современное оборудование, удобные зоны для кофе-брейков. Персонал очень внимательный и отзывчивый. Обязательно вернёмся снова.",
+  },
+  {
+    name: "Q S",
+    date: "3 февраля 2025",
+    text: "Приятное место для работы: удобные столы, быстрый Wi-Fi, уютная обстановка. Идеально подходит для продуктивной работы и встреч с друзьями.",
+  },
+  {
+    name: "Айгуль Абубакирова",
+    date: "5 марта 2025",
+    text: "Классный коворкинг, отличное место провести встречу, или просто поработать в тишине и вдали от суеты! Понравилось всё — рекомендую.",
+  },
+];
+
+function SectionLabel({ children }: { children: React.ReactNode }) {
+  return (
+    <h2 className="font-display font-bold text-sm text-muted uppercase tracking-widest mb-3">
+      {children}
+    </h2>
+  );
+}
 
 function PhotoBanner({ space }: { space: Space }) {
   const [i, setI] = useState(0);
@@ -142,6 +295,7 @@ export default function Home() {
 
   const [date, setDate] = useState(fmtDate(new Date()));
   const [tab, setTab] = useState<"rooms" | "seats">("rooms");
+  const [menuOpen, setMenuOpen] = useState(false);
   const [spaces, setSpaces] = useState<Space[]>([]);
   const [bookings, setBookings] = useState<Booking[]>([]);
   const [loading, setLoading] = useState(true);
@@ -178,6 +332,7 @@ export default function Home() {
 
   const rooms = spaces.filter((s) => s.type === "room");
   const openspace = spaces.find((s) => s.type === "seat") || null;
+  const pricedSpaces = spaces.filter((s) => s.price_per_hour > 0);
 
   function busyAt(spaceId: number, hour: number) {
     return bookings.some(
@@ -207,6 +362,12 @@ export default function Home() {
     } else {
       setRoomSel({ roomId, start: hour, end: hour + 1 });
     }
+  }
+
+  function goToBooking(nextTab: "rooms" | "seats") {
+    setTab(nextTab);
+    setMessage(null);
+    document.getElementById("spaces")?.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   const selection =
@@ -267,26 +428,131 @@ export default function Home() {
   return (
     <main className="min-h-screen">
       {/* Шапка */}
-      <header className="border-b border-line bg-white/80 backdrop-blur sticky top-0 z-10">
-        <div className="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
-          <div>
-            <div className="font-display font-900 text-xl tracking-tight">
-              Coworking <span className="text-cobalt">TEAM</span>
-            </div>
-            <div className="text-xs text-muted font-mono">бронирование залов и мест · 09:00–21:00</div>
-          </div>
-          <a href="/admin" className="text-xs font-semibold text-muted hover:text-cobalt">
-            Для администратора →
+      <header className="border-b border-line bg-white/80 backdrop-blur sticky top-0 z-20">
+        <div className="mx-auto max-w-6xl px-4 h-16 flex items-center justify-between gap-4">
+          <a href="#hero" className="font-display font-900 text-lg tracking-tight shrink-0">
+            Coworking <span className="text-cobalt">TEAM</span>
           </a>
+
+          <nav className="hidden lg:flex items-center gap-6 text-sm font-semibold text-muted">
+            {NAV_LINKS.map((l) => (
+              <a key={l.href} href={l.href} className="hover:text-cobalt transition-colors whitespace-nowrap">
+                {l.label}
+              </a>
+            ))}
+          </nav>
+
+          <div className="flex items-center gap-2 shrink-0">
+            <a href="#spaces" className="hidden sm:inline-flex btn btn-primary !py-2.5 !px-4 text-sm">
+              Забронировать
+            </a>
+            <button
+              onClick={() => setMenuOpen((v) => !v)}
+              aria-label={menuOpen ? "Закрыть меню" : "Открыть меню"}
+              className="lg:hidden w-10 h-10 rounded-xl border border-line flex items-center justify-center text-ink hover:border-cobalt transition-colors"
+            >
+              {menuOpen ? <IconClose /> : <IconMenu />}
+            </button>
+          </div>
         </div>
+
+        {menuOpen && (
+          <nav className="lg:hidden border-t border-line bg-white px-4 py-3 flex flex-col gap-1 text-sm font-semibold text-ink">
+            {NAV_LINKS.map((l) => (
+              <a
+                key={l.href}
+                href={l.href}
+                onClick={() => setMenuOpen(false)}
+                className="py-2.5 hover:text-cobalt transition-colors"
+              >
+                {l.label}
+              </a>
+            ))}
+            <a
+              href="#spaces"
+              onClick={() => setMenuOpen(false)}
+              className="btn btn-primary w-full mt-2 sm:hidden"
+            >
+              Забронировать
+            </a>
+          </nav>
+        )}
       </header>
 
-      <div className="mx-auto max-w-6xl px-4 py-8 space-y-8">
-        {/* Дата */}
-        <section>
-          <h2 className="font-display font-bold text-sm text-muted uppercase tracking-widest mb-3">
-            Дата
-          </h2>
+      <div className="mx-auto max-w-6xl px-4 py-8 space-y-16">
+        {/* Hero */}
+        <section id="hero" className="blueprint rounded-3xl border border-line px-5 sm:px-10 py-12 sm:py-16 text-center scroll-mt-28">
+          <div className="font-display font-900 text-3xl sm:text-5xl tracking-tight">
+            Coworking <span className="text-cobalt">TEAM</span>
+          </div>
+          <p className="mt-4 text-base sm:text-lg text-ink/80 max-w-xl mx-auto">
+            Пространство для работы, встреч и роста в центре Астаны
+          </p>
+          <p className="mt-2 text-sm text-muted max-w-lg mx-auto">
+            Конференц-залы и опенспейс с почасовой арендой. Выберите время онлайн —
+            подтвердим бронь и подготовим всё к вашему приходу.
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center gap-3 mt-7">
+            <button onClick={() => goToBooking("rooms")} className="btn btn-primary">
+              Забронировать место
+            </button>
+            <a
+              href={WHATSAPP_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn gap-2 bg-[#25D366] text-white hover:bg-[#1EBE5A]"
+            >
+              <IconWhatsapp />
+              Написать в WhatsApp
+            </a>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-8 text-xs font-mono text-muted uppercase tracking-wide">
+            <span>{rooms.length || "—"} конференц-зала</span>
+            <span className="w-1 h-1 rounded-full bg-line hidden sm:inline-block" />
+            <span>{openspace ? `${openspace.capacity} мест в опенспейсе` : "опенспейс"}</span>
+            <span className="w-1 h-1 rounded-full bg-line hidden sm:inline-block" />
+            <span>09:00–21:00 ежедневно</span>
+          </div>
+
+          {pricedSpaces.length > 0 && (
+            <div className="flex gap-2 overflow-x-auto justify-center flex-wrap mt-6">
+              {pricedSpaces.map((s) => (
+                <span
+                  key={s.id}
+                  className="shrink-0 bg-white border border-line rounded-full px-3.5 py-1.5 text-xs font-semibold text-ink"
+                >
+                  {s.name} <span className="text-cobalt">от {fmtPrice(s.price_per_hour)}/час</span>
+                </span>
+              ))}
+            </div>
+          )}
+        </section>
+
+        {/* Преимущества */}
+        <section className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+          {FEATURES.map((f) => (
+            <div key={f.title} className="card p-4 sm:p-5 text-center sm:text-left">
+              <div className="w-10 h-10 rounded-xl bg-cobalt/10 text-cobalt flex items-center justify-center mx-auto sm:mx-0">
+                {f.icon}
+              </div>
+              <div className="font-display font-bold text-sm mt-3">{f.title}</div>
+              <div className="text-xs text-muted mt-1">{f.text}</div>
+            </div>
+          ))}
+        </section>
+
+        {/* Пространства и бронирование */}
+        <section id="spaces" className="scroll-mt-28 space-y-6">
+          <div>
+            <SectionLabel>Пространства и бронирование</SectionLabel>
+            <p className="text-sm text-muted -mt-1">
+              Выберите дату, зал или место в опенспейсе — и оставьте заявку. Администратор подтвердит бронь.
+            </p>
+          </div>
+
+          {/* Дата */}
           <div className="flex gap-2 overflow-x-auto pb-2">
             {days.map((d) => {
               const v = fmtDate(d);
@@ -311,230 +577,396 @@ export default function Home() {
               );
             })}
           </div>
+
+          {/* Табы */}
+          <div className="flex gap-2">
+            <button
+              onClick={() => { setTab("rooms"); setMessage(null); }}
+              className={`btn ${tab === "rooms" ? "btn-primary" : "btn-ghost"}`}
+            >
+              Конференц-залы
+            </button>
+            <button
+              onClick={() => { setTab("seats"); setRoomSel(null); setMessage(null); }}
+              className={`btn ${tab === "seats" ? "btn-primary" : "btn-ghost"}`}
+            >
+              Опенспейс{openspace ? ` · ${openspace.capacity} мест` : ""}
+            </button>
+          </div>
+
+          {loading ? (
+            <div className="card p-10 text-center text-muted">Загружаю занятость…</div>
+          ) : tab === "rooms" ? (
+            /* ЗАЛЫ */
+            <div className="space-y-5">
+              {rooms.map((room) => (
+                <div key={room.id} className="card overflow-hidden">
+                  <PhotoBanner space={room} />
+                  <div className="p-5">
+                    <div className="flex items-start justify-between gap-3 mb-1">
+                      <div>
+                        <span className="font-display font-bold">{room.name}</span>
+                        <SpaceMeta space={room} />
+                      </div>
+                      {room.price_per_hour > 0 && (
+                        <span className="shrink-0 text-sm text-cobalt font-mono font-bold whitespace-nowrap">
+                          от {fmtPrice(room.price_per_hour)}/час
+                        </span>
+                      )}
+                    </div>
+                    {room.description && (
+                      <p className="text-sm text-muted mt-2 line-clamp-2">{room.description}</p>
+                    )}
+                    {room.amenities?.length > 0 && (
+                      <div className="flex flex-wrap gap-1.5 mt-3">
+                        {room.amenities.map((a, i) => (
+                          <span
+                            key={i}
+                            className="text-[11px] bg-paper border border-line rounded-full px-2.5 py-1 text-muted"
+                          >
+                            {a}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                    <div className="flex items-center justify-between mt-4 mb-2">
+                      <span className="text-[11px] text-muted font-mono uppercase tracking-wide">
+                        {date}
+                      </span>
+                      <span className="text-[11px] text-muted font-mono">кликните по свободным часам</span>
+                    </div>
+                    <div className="grid grid-cols-6 sm:grid-cols-12 gap-1.5">
+                      {HOURS.map((h) => {
+                        const busy = busyAt(room.id, h);
+                        const past = isToday && h < nowHour;
+                        const sel =
+                          roomSel?.roomId === room.id && h >= roomSel.start && h < roomSel.end;
+                        const cls = sel
+                          ? "slot-selected"
+                          : busy
+                          ? "slot-busy"
+                          : past
+                          ? "slot-past"
+                          : "slot-free";
+                        return (
+                          <button
+                            key={h}
+                            disabled={busy || past}
+                            onClick={() => clickRoomSlot(room.id, h)}
+                            className={`slot ${cls}`}
+                            title={busy ? "Занято" : `${h}:00–${h + 1}:00`}
+                          >
+                            {h}:00
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                </div>
+              ))}
+              {rooms.length === 0 && (
+                <div className="card p-10 text-center text-muted">Залы пока не настроены.</div>
+              )}
+            </div>
+          ) : !openspace ? (
+            <div className="card p-10 text-center text-muted">Опенспейс пока не настроен.</div>
+          ) : (
+            /* ОПЕНСПЕЙС — без выбора конкретного места, только общий лимит */
+            <div className="card overflow-hidden">
+              <PhotoBanner space={openspace} />
+              <div className="p-5">
+                <div className="flex items-start justify-between gap-3 mb-1">
+                  <div>
+                    <span className="font-display font-bold">{openspace.name}</span>
+                    <SpaceMeta space={openspace} />
+                  </div>
+                  {openspace.price_per_hour > 0 && (
+                    <span className="shrink-0 text-sm text-cobalt font-mono font-bold whitespace-nowrap">
+                      от {fmtPrice(openspace.price_per_hour)}/час
+                    </span>
+                  )}
+                </div>
+                {openspace.description && (
+                  <p className="text-sm text-muted mt-2 line-clamp-2">{openspace.description}</p>
+                )}
+                {openspace.amenities?.length > 0 && (
+                  <div className="flex flex-wrap gap-1.5 mt-3">
+                    {openspace.amenities.map((a, i) => (
+                      <span
+                        key={i}
+                        className="text-[11px] bg-paper border border-line rounded-full px-2.5 py-1 text-muted"
+                      >
+                        {a}
+                      </span>
+                    ))}
+                  </div>
+                )}
+
+                <div className="flex flex-wrap items-center gap-3 mt-5 mb-5">
+                  <span className="text-sm font-semibold">Время:</span>
+                  <select
+                    value={seatRange.start}
+                    onChange={(e) => {
+                      const start = Number(e.target.value);
+                      setSeatRange((r) => ({ start, end: Math.max(start + 1, r.end) }));
+                      setMessage(null);
+                    }}
+                    className="!w-auto"
+                  >
+                    {HOURS.map((h) => (
+                      <option key={h} value={h}>с {h}:00</option>
+                    ))}
+                  </select>
+                  <select
+                    value={seatRange.end}
+                    onChange={(e) => { setSeatRange((r) => ({ ...r, end: Number(e.target.value) })); setMessage(null); }}
+                    className="!w-auto"
+                  >
+                    {HOURS.filter((h) => h + 1 > seatRange.start).map((h) => (
+                      <option key={h + 1} value={h + 1}>до {h + 1}:00</option>
+                    ))}
+                  </select>
+                </div>
+
+                <div className="blueprint rounded-xl border border-line p-6 sm:p-8 text-center">
+                  <div className="text-[10px] font-mono text-cobalt/60 mb-2 uppercase tracking-widest">
+                    Свободно мест на {seatRange.start}:00–{seatRange.end}:00
+                  </div>
+                  <div
+                    className={`font-display font-900 text-5xl ${
+                      openspaceFree > 0 ? "text-cobalt" : "text-coral"
+                    }`}
+                  >
+                    {openspaceFree} <span className="text-2xl text-muted font-body font-normal">/ {openspace.capacity}</span>
+                  </div>
+                  {openspaceFree === 0 && (
+                    <div className="text-sm text-coral font-semibold mt-3">
+                      На это время свободных мест нет — выберите другое время.
+                    </div>
+                  )}
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Панель оформления */}
+          {selection?.space && (
+            <div className="card p-5 border-cobalt/40">
+              <div className="font-display font-bold mb-1">Оформление брони</div>
+              <div className="text-sm text-muted mb-4 font-mono">
+                {selection.space.name} · {date} · {selection.start}:00–{selection.end}:00
+                {" "}({selection.end - selection.start} ч)
+                {selectionPrice > 0 && (
+                  <span className="text-cobalt font-semibold"> · {fmtPrice(selectionPrice)}</span>
+                )}
+              </div>
+              <div className="grid sm:grid-cols-3 gap-3">
+                <input
+                  placeholder="Ваше имя"
+                  value={form.name}
+                  onChange={(e) => setForm({ ...form, name: e.target.value })}
+                />
+                <input
+                  placeholder="Телефон (+7 ...)"
+                  value={form.phone}
+                  onChange={(e) => setForm({ ...form, phone: e.target.value })}
+                />
+                <button onClick={submit} disabled={sending} className="btn btn-primary">
+                  {sending ? "Отправляю…" : "Забронировать"}
+                </button>
+              </div>
+              <div className="text-[11px] text-muted mt-3">
+                Бронь будет подтверждена администратором.
+              </div>
+            </div>
+          )}
+
+          {message && (
+            <div
+              className={`rounded-xl px-5 py-4 text-sm font-semibold ${
+                message.kind === "ok" ? "bg-mintSoft text-mint" : "bg-coralSoft text-coral"
+              }`}
+            >
+              {message.text}
+            </div>
+          )}
         </section>
 
-        {/* Табы */}
-        <div className="flex gap-2">
-          <button
-            onClick={() => { setTab("rooms"); setMessage(null); }}
-            className={`btn ${tab === "rooms" ? "btn-primary" : "btn-ghost"}`}
-          >
-            Конференц-залы
-          </button>
-          <button
-            onClick={() => { setTab("seats"); setRoomSel(null); setMessage(null); }}
-            className={`btn ${tab === "seats" ? "btn-primary" : "btn-ghost"}`}
-          >
-            Опенспейс{openspace ? ` · ${openspace.capacity} мест` : ""}
-          </button>
-        </div>
+        {/* Виртуальный тур */}
+        <section id="tour" className="scroll-mt-28">
+          <SectionLabel>Виртуальный тур</SectionLabel>
+          <p className="text-sm text-muted -mt-1 mb-4">
+            Осмотритесь внутри — панорама на 360°, двигайте мышкой или пальцем, чтобы оглядеться.
+          </p>
+          <div className="card overflow-hidden">
+            <iframe
+              src={VIRTUAL_TOUR_SRC}
+              className="w-full h-72 sm:h-[420px]"
+              style={{ border: 0 }}
+              loading="lazy"
+              allowFullScreen
+              title="Виртуальный 360° тур по Coworking TEAM"
+            />
+          </div>
+        </section>
 
-        {loading ? (
-          <div className="card p-10 text-center text-muted">Загружаю занятость…</div>
-        ) : tab === "rooms" ? (
-          /* ЗАЛЫ */
-          <section className="space-y-5">
-            {rooms.map((room) => (
-              <div key={room.id} className="card overflow-hidden">
-                <PhotoBanner space={room} />
-                <div className="p-5">
-                  <div className="flex items-start justify-between gap-3 mb-1">
-                    <div>
-                      <span className="font-display font-bold">{room.name}</span>
-                      <SpaceMeta space={room} />
+        {/* Цены */}
+        <section id="prices" className="scroll-mt-28">
+          <SectionLabel>Цены</SectionLabel>
+          <p className="text-sm text-muted -mt-1 mb-4">
+            Стоимость аренды за час, актуальные тарифы всегда видны здесь.
+          </p>
+          {spaces.length === 0 ? (
+            <div className="card p-10 text-center text-muted">Пространства пока не настроены.</div>
+          ) : (
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {spaces.map((s) => (
+                <div key={s.id} className="card p-5 flex items-center justify-between gap-3">
+                  <div>
+                    <div className="font-display font-bold">{s.name}</div>
+                    <div className="text-xs text-muted font-mono mt-1">
+                      {s.type === "room" ? `Конференц-зал · до ${s.capacity} чел.` : `Опенспейс · ${s.capacity} мест`}
                     </div>
-                    {room.price_per_hour > 0 && (
-                      <span className="shrink-0 text-sm text-cobalt font-mono font-bold whitespace-nowrap">
-                        от {fmtPrice(room.price_per_hour)}/час
-                      </span>
-                    )}
                   </div>
-                  {room.description && (
-                    <p className="text-sm text-muted mt-2 line-clamp-2">{room.description}</p>
-                  )}
-                  {room.amenities?.length > 0 && (
-                    <div className="flex flex-wrap gap-1.5 mt-3">
-                      {room.amenities.map((a, i) => (
-                        <span
-                          key={i}
-                          className="text-[11px] bg-paper border border-line rounded-full px-2.5 py-1 text-muted"
-                        >
-                          {a}
-                        </span>
-                      ))}
-                    </div>
-                  )}
-                  <div className="flex items-center justify-between mt-4 mb-2">
-                    <span className="text-[11px] text-muted font-mono uppercase tracking-wide">
-                      {date}
-                    </span>
-                    <span className="text-[11px] text-muted font-mono">кликните по свободным часам</span>
+                  <div className="shrink-0 text-lg font-display font-bold text-cobalt whitespace-nowrap">
+                    {s.price_per_hour > 0 ? `${fmtPrice(s.price_per_hour)}/час` : "по запросу"}
                   </div>
-                  <div className="grid grid-cols-6 sm:grid-cols-12 gap-1.5">
-                    {HOURS.map((h) => {
-                      const busy = busyAt(room.id, h);
-                      const past = isToday && h < nowHour;
-                      const sel =
-                        roomSel?.roomId === room.id && h >= roomSel.start && h < roomSel.end;
-                      const cls = sel
-                        ? "slot-selected"
-                        : busy
-                        ? "slot-busy"
-                        : past
-                        ? "slot-past"
-                        : "slot-free";
-                      return (
-                        <button
-                          key={h}
-                          disabled={busy || past}
-                          onClick={() => clickRoomSlot(room.id, h)}
-                          className={`slot ${cls}`}
-                          title={busy ? "Занято" : `${h}:00–${h + 1}:00`}
-                        >
-                          {h}:00
-                        </button>
-                      );
-                    })}
-                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+
+        {/* Отзывы */}
+        <section id="reviews" className="scroll-mt-28">
+          <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
+            <div>
+              <SectionLabel>Отзывы</SectionLabel>
+              <p className="text-sm text-muted -mt-1">Что говорят клиенты, которые уже у нас поработали.</p>
+            </div>
+            <div className="flex items-center gap-2 shrink-0">
+              <span className="inline-flex items-center gap-1 text-cobalt">
+                <IconStar />
+                <span className="font-display font-bold text-lg text-ink">{REVIEWS_RATING.score}</span>
+              </span>
+              <span className="text-xs text-muted">
+                · {REVIEWS_RATING.ratings} оценок · {REVIEWS_RATING.reviews} отзыва на 2ГИС
+              </span>
+            </div>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {REVIEWS.map((r, i) => (
+              <div key={i} className="card p-5 flex flex-col">
+                <span className="font-display font-900 text-3xl text-cobalt/30 leading-none">“</span>
+                <p className="text-sm text-ink/85 mt-1 flex-1">{r.text}</p>
+                <div className="flex items-center justify-between mt-4 pt-3 border-t border-line">
+                  <span className="text-sm font-semibold">{r.name}</span>
+                  <span className="text-[11px] text-muted font-mono">{r.date}</span>
                 </div>
               </div>
             ))}
-          </section>
-        ) : !openspace ? (
-          <div className="card p-10 text-center text-muted">Опенспейс пока не настроен.</div>
-        ) : (
-          /* ОПЕНСПЕЙС — без выбора конкретного места, только общий лимит */
-          <section className="card overflow-hidden">
-            <PhotoBanner space={openspace} />
-            <div className="p-5">
-              <div className="flex items-start justify-between gap-3 mb-1">
-                <div>
-                  <span className="font-display font-bold">{openspace.name}</span>
-                  <SpaceMeta space={openspace} />
-                </div>
-                {openspace.price_per_hour > 0 && (
-                  <span className="shrink-0 text-sm text-cobalt font-mono font-bold whitespace-nowrap">
-                    от {fmtPrice(openspace.price_per_hour)}/час
-                  </span>
-                )}
-              </div>
-              {openspace.description && (
-                <p className="text-sm text-muted mt-2 line-clamp-2">{openspace.description}</p>
-              )}
-              {openspace.amenities?.length > 0 && (
-                <div className="flex flex-wrap gap-1.5 mt-3">
-                  {openspace.amenities.map((a, i) => (
-                    <span
-                      key={i}
-                      className="text-[11px] bg-paper border border-line rounded-full px-2.5 py-1 text-muted"
-                    >
-                      {a}
-                    </span>
-                  ))}
-                </div>
-              )}
-
-              <div className="flex flex-wrap items-center gap-3 mt-5 mb-5">
-                <span className="text-sm font-semibold">Время:</span>
-                <select
-                  value={seatRange.start}
-                  onChange={(e) => {
-                    const start = Number(e.target.value);
-                    setSeatRange((r) => ({ start, end: Math.max(start + 1, r.end) }));
-                    setMessage(null);
-                  }}
-                  className="!w-auto"
-                >
-                  {HOURS.map((h) => (
-                    <option key={h} value={h}>с {h}:00</option>
-                  ))}
-                </select>
-                <select
-                  value={seatRange.end}
-                  onChange={(e) => { setSeatRange((r) => ({ ...r, end: Number(e.target.value) })); setMessage(null); }}
-                  className="!w-auto"
-                >
-                  {HOURS.filter((h) => h + 1 > seatRange.start).map((h) => (
-                    <option key={h + 1} value={h + 1}>до {h + 1}:00</option>
-                  ))}
-                </select>
-              </div>
-
-              <div className="blueprint rounded-xl border border-line p-6 sm:p-8 text-center">
-                <div className="text-[10px] font-mono text-cobalt/60 mb-2 uppercase tracking-widest">
-                  Свободно мест на {seatRange.start}:00–{seatRange.end}:00
-                </div>
-                <div
-                  className={`font-display font-900 text-5xl ${
-                    openspaceFree > 0 ? "text-cobalt" : "text-coral"
-                  }`}
-                >
-                  {openspaceFree} <span className="text-2xl text-muted font-body font-normal">/ {openspace.capacity}</span>
-                </div>
-                {openspaceFree === 0 && (
-                  <div className="text-sm text-coral font-semibold mt-3">
-                    На это время свободных мест нет — выберите другое время.
-                  </div>
-                )}
-              </div>
-            </div>
-          </section>
-        )}
-
-        {/* Панель оформления */}
-        {selection?.space && (
-          <section className="card p-5 border-cobalt/40">
-            <div className="font-display font-bold mb-1">Оформление брони</div>
-            <div className="text-sm text-muted mb-4 font-mono">
-              {selection.space.name} · {date} · {selection.start}:00–{selection.end}:00
-              {" "}({selection.end - selection.start} ч)
-              {selectionPrice > 0 && (
-                <span className="text-cobalt font-semibold"> · {fmtPrice(selectionPrice)}</span>
-              )}
-            </div>
-            <div className="grid sm:grid-cols-3 gap-3">
-              <input
-                placeholder="Ваше имя"
-                value={form.name}
-                onChange={(e) => setForm({ ...form, name: e.target.value })}
-              />
-              <input
-                placeholder="Телефон (+7 ...)"
-                value={form.phone}
-                onChange={(e) => setForm({ ...form, phone: e.target.value })}
-              />
-              <button onClick={submit} disabled={sending} className="btn btn-primary">
-                {sending ? "Отправляю…" : "Забронировать"}
-              </button>
-            </div>
-            <div className="text-[11px] text-muted mt-3">
-              Бронь будет подтверждена администратором.
-            </div>
-            <a
-              href={WHATSAPP_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn w-full mt-4 gap-2 bg-[#25D366] text-white hover:bg-[#1EBE5A]"
-            >
-              <IconWhatsapp />
-              Есть вопросы? Написать в WhatsApp
-            </a>
-          </section>
-        )}
-
-        {message && (
-          <div
-            className={`rounded-xl px-5 py-4 text-sm font-semibold ${
-              message.kind === "ok" ? "bg-mintSoft text-mint" : "bg-coralSoft text-coral"
-            }`}
-          >
-            {message.text}
           </div>
-        )}
+
+          <div className="flex justify-center mt-6">
+            <a href={REVIEWS_LINK} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+              Смотреть ещё отзывы на 2ГИС →
+            </a>
+          </div>
+        </section>
+
+        {/* Локация */}
+        <section id="location" className="scroll-mt-28">
+          <SectionLabel>Локация</SectionLabel>
+          <div className="grid lg:grid-cols-2 gap-4 mt-1">
+            <div className="card p-6 flex flex-col justify-center">
+              <div className="flex items-start gap-3">
+                <div className="w-10 h-10 rounded-xl bg-cobalt/10 text-cobalt flex items-center justify-center shrink-0">
+                  <IconPin />
+                </div>
+                <div>
+                  <div className="font-display font-bold">{ADDRESS}</div>
+                  <div className="text-sm text-muted mt-1">Работаем ежедневно, 09:00–21:00</div>
+                </div>
+              </div>
+              <div className="flex flex-wrap gap-3 mt-6">
+                <a
+                  href={MAPS_DIRECTIONS_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary"
+                >
+                  Проложить маршрут
+                </a>
+                <a
+                  href={WHATSAPP_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn gap-2 bg-[#25D366] text-white hover:bg-[#1EBE5A]"
+                >
+                  <IconWhatsapp />
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+            <iframe
+              src={MAPS_EMBED_SRC}
+              className="w-full h-72 lg:h-auto min-h-[280px] rounded-2xl border border-line"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Расположение Coworking TEAM на карте"
+            />
+          </div>
+        </section>
+
+        {/* Контакты */}
+        <section id="contacts" className="scroll-mt-28">
+          <SectionLabel>Контакты</SectionLabel>
+          <div className="card p-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <a href={`tel:${PHONE_MOBILE.tel}`} className="flex items-center gap-3 group">
+              <div className="w-9 h-9 rounded-lg bg-cobalt/10 text-cobalt flex items-center justify-center shrink-0">
+                <IconPhone />
+              </div>
+              <div>
+                <div className="text-[11px] text-muted">Телефон</div>
+                <div className="text-sm font-semibold group-hover:text-cobalt">{PHONE_MOBILE.display}</div>
+              </div>
+            </a>
+            <a href={`tel:${PHONE_LANDLINE.tel}`} className="flex items-center gap-3 group">
+              <div className="w-9 h-9 rounded-lg bg-cobalt/10 text-cobalt flex items-center justify-center shrink-0">
+                <IconPhone />
+              </div>
+              <div>
+                <div className="text-[11px] text-muted">Городской</div>
+                <div className="text-sm font-semibold group-hover:text-cobalt">{PHONE_LANDLINE.display}</div>
+              </div>
+            </a>
+            <a href={`mailto:${EMAIL}`} className="flex items-center gap-3 group">
+              <div className="w-9 h-9 rounded-lg bg-cobalt/10 text-cobalt flex items-center justify-center shrink-0">
+                <IconMail />
+              </div>
+              <div className="min-w-0">
+                <div className="text-[11px] text-muted">Email</div>
+                <div className="text-sm font-semibold group-hover:text-cobalt truncate">{EMAIL}</div>
+              </div>
+            </a>
+            <a href={INSTAGRAM.link} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group">
+              <div className="w-9 h-9 rounded-lg bg-cobalt/10 text-cobalt flex items-center justify-center shrink-0">
+                <IconInstagram />
+              </div>
+              <div>
+                <div className="text-[11px] text-muted">Instagram</div>
+                <div className="text-sm font-semibold group-hover:text-cobalt">{INSTAGRAM.handle}</div>
+              </div>
+            </a>
+          </div>
+        </section>
       </div>
 
       <footer className="border-t border-line py-6 text-center text-xs text-muted font-mono">
-        Coworking TEAM · система бронирования
+        Coworking TEAM · система бронирования ·{" "}
+        <a href="/admin" className="hover:text-cobalt">админ</a>
       </footer>
     </main>
   );
