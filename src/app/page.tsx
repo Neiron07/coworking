@@ -153,6 +153,13 @@ function IconClose() {
     </svg>
   );
 }
+function IconChevronDown() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-5 h-5 shrink-0">
+      <polyline points="6 9 12 15 18 9" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
 
 const WHATSAPP_NUMBER = "77010657700";
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
@@ -163,6 +170,7 @@ const INSTAGRAM = { handle: "@coworking_team.kz", link: "https://instagram.com/c
 const ADDRESS = "Highvill Astana, Block G, просп. Кошкарбаева 10/1, Астана";
 const MAPS_EMBED_SRC = `https://www.google.com/maps?q=${encodeURIComponent(ADDRESS)}&output=embed`;
 const MAPS_DIRECTIONS_LINK = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(ADDRESS)}`;
+const HERO_IMAGE = "https://coworking-team.kz/wp-content/uploads/2020/11/DSCF3021-scaled.jpg";
 const VIRTUAL_TOUR_SRC =
   "https://www.google.com/maps/embed?pb=!4v1610636663891!6m8!1m7!1sCAoSLEFGMVFpcE9WUXduRWhXU08zME9xZllkaVhTTTdzOFNYeDFlMTJqNS1ycjdH!2m2!1d51.1272797!2d71.4691857!3f120!4f20!5f0.7820865974627469";
 
@@ -172,7 +180,31 @@ const NAV_LINKS = [
   { href: "#tour", label: "Тур" },
   { href: "#reviews", label: "Отзывы" },
   { href: "#location", label: "Локация" },
+  { href: "#faq", label: "Вопросы" },
   { href: "#contacts", label: "Контакты" },
+];
+
+const FAQ_ITEMS = [
+  {
+    q: "Как забронировать зал или место в опенспейсе?",
+    a: "Выберите дату и время в разделе «Пространства», укажите имя и телефон и отправьте заявку. Она сразу блокирует выбранное время, а администратор свяжется с вами и подтвердит бронь.",
+  },
+  {
+    q: "Когда и как оплачивать бронирование?",
+    a: "Оплата происходит на месте, в день визита. Способы оплаты уточняйте у администратора по телефону или в WhatsApp.",
+  },
+  {
+    q: "Можно ли отменить или перенести бронь?",
+    a: "Да, напишите или позвоните администратору — по WhatsApp или телефону из раздела «Контакты» — и он перенесёт или отменит бронь.",
+  },
+  {
+    q: "На сколько часов можно забронировать пространство?",
+    a: "Минимальный шаг — 1 час, в любое время с 09:00 до 21:00. Часы можно комбинировать — например, взять зал с 14:00 до 17:00.",
+  },
+  {
+    q: "Что уже включено в аренду?",
+    a: "Wi-Fi и электричество на каждом месте, чай и кофе, доступ к принтеру и сканеру на ресепшене — отдельно ничего доплачивать не нужно.",
+  },
 ];
 
 const FEATURES = [
@@ -296,6 +328,7 @@ export default function Home() {
   const [date, setDate] = useState(fmtDate(new Date()));
   const [tab, setTab] = useState<"rooms" | "seats">("rooms");
   const [menuOpen, setMenuOpen] = useState(false);
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [spaces, setSpaces] = useState<Space[]>([]);
   const [bookings, setBookings] = useState<Booking[]>([]);
   const [loading, setLoading] = useState(true);
@@ -481,53 +514,61 @@ export default function Home() {
 
       <div className="mx-auto max-w-6xl px-4 py-8 space-y-16">
         {/* Hero */}
-        <section id="hero" className="blueprint rounded-3xl border border-line px-5 sm:px-10 py-12 sm:py-16 text-center scroll-mt-28">
-          <div className="font-display font-900 text-3xl sm:text-5xl tracking-tight">
-            Coworking <span className="text-cobalt">TEAM</span>
-          </div>
-          <p className="mt-4 text-base sm:text-lg text-ink/80 max-w-xl mx-auto">
-            Пространство для работы, встреч и роста в центре Астаны
-          </p>
-          <p className="mt-2 text-sm text-muted max-w-lg mx-auto">
-            Конференц-залы и опенспейс с почасовой арендой. Выберите время онлайн —
-            подтвердим бронь и подготовим всё к вашему приходу.
-          </p>
+        <section id="hero" className="relative overflow-hidden rounded-3xl border border-line text-center scroll-mt-28">
+          <div
+            className="absolute inset-0 bg-cover bg-center"
+            style={{ backgroundImage: `url(${HERO_IMAGE})` }}
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/70 to-ink/90" />
 
-          <div className="flex flex-wrap items-center justify-center gap-3 mt-7">
-            <button onClick={() => goToBooking("rooms")} className="btn btn-primary">
-              Забронировать место
-            </button>
-            <a
-              href={WHATSAPP_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn gap-2 bg-[#25D366] text-white hover:bg-[#1EBE5A]"
-            >
-              <IconWhatsapp />
-              Написать в WhatsApp
-            </a>
-          </div>
-
-          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-8 text-xs font-mono text-muted uppercase tracking-wide">
-            <span>{rooms.length || "—"} конференц-зала</span>
-            <span className="w-1 h-1 rounded-full bg-line hidden sm:inline-block" />
-            <span>{openspace ? `${openspace.capacity} мест в опенспейсе` : "опенспейс"}</span>
-            <span className="w-1 h-1 rounded-full bg-line hidden sm:inline-block" />
-            <span>09:00–21:00 ежедневно</span>
-          </div>
-
-          {pricedSpaces.length > 0 && (
-            <div className="flex gap-2 overflow-x-auto justify-center flex-wrap mt-6">
-              {pricedSpaces.map((s) => (
-                <span
-                  key={s.id}
-                  className="shrink-0 bg-white border border-line rounded-full px-3.5 py-1.5 text-xs font-semibold text-ink"
-                >
-                  {s.name} <span className="text-cobalt">от {fmtPrice(s.price_per_hour)}/час</span>
-                </span>
-              ))}
+          <div className="relative px-5 sm:px-10 py-16 sm:py-24">
+            <div className="font-display font-900 text-3xl sm:text-5xl tracking-tight text-white">
+              Coworking <span className="text-[#E3C27A]">TEAM</span>
             </div>
-          )}
+            <p className="mt-4 text-base sm:text-lg text-white/90 max-w-xl mx-auto">
+              Пространство для работы, встреч и роста в центре Астаны
+            </p>
+            <p className="mt-2 text-sm text-white/70 max-w-lg mx-auto">
+              Конференц-залы и опенспейс с почасовой арендой. Выберите время онлайн —
+              подтвердим бронь и подготовим всё к вашему приходу.
+            </p>
+
+            <div className="flex flex-wrap items-center justify-center gap-3 mt-7">
+              <button onClick={() => goToBooking("rooms")} className="btn btn-primary">
+                Забронировать место
+              </button>
+              <a
+                href={WHATSAPP_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn gap-2 bg-[#25D366] text-white hover:bg-[#1EBE5A]"
+              >
+                <IconWhatsapp />
+                Написать в WhatsApp
+              </a>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-8 text-xs font-mono text-white/60 uppercase tracking-wide">
+              <span>{rooms.length || "—"} конференц-зала</span>
+              <span className="w-1 h-1 rounded-full bg-white/30 hidden sm:inline-block" />
+              <span>{openspace ? `${openspace.capacity} мест в опенспейсе` : "опенспейс"}</span>
+              <span className="w-1 h-1 rounded-full bg-white/30 hidden sm:inline-block" />
+              <span>09:00–21:00 ежедневно</span>
+            </div>
+
+            {pricedSpaces.length > 0 && (
+              <div className="flex gap-2 overflow-x-auto justify-center flex-wrap mt-6">
+                {pricedSpaces.map((s) => (
+                  <span
+                    key={s.id}
+                    className="shrink-0 bg-white/95 border border-line rounded-full px-3.5 py-1.5 text-xs font-semibold text-ink"
+                  >
+                    {s.name} <span className="text-cobalt">от {fmtPrice(s.price_per_hour)}/час</span>
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
         </section>
 
         {/* Преимущества */}
@@ -917,6 +958,33 @@ export default function Home() {
               referrerPolicy="no-referrer-when-downgrade"
               title="Расположение Coworking TEAM на карте"
             />
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section id="faq" className="scroll-mt-28">
+          <SectionLabel>Вопросы и ответы</SectionLabel>
+          <p className="text-sm text-muted -mt-1 mb-4">
+            Если не нашли ответ здесь — напишите нам в WhatsApp, ответим быстро.
+          </p>
+          <div className="card divide-y divide-line overflow-hidden">
+            {FAQ_ITEMS.map((item, i) => {
+              const open = openFaq === i;
+              return (
+                <div key={i}>
+                  <button
+                    onClick={() => setOpenFaq(open ? null : i)}
+                    className="w-full flex items-center justify-between gap-4 text-left px-5 py-4"
+                  >
+                    <span className="font-semibold text-sm sm:text-base">{item.q}</span>
+                    <span className={`text-cobalt transition-transform ${open ? "rotate-180" : ""}`}>
+                      <IconChevronDown />
+                    </span>
+                  </button>
+                  {open && <p className="px-5 pb-4 -mt-1 text-sm text-muted">{item.a}</p>}
+                </div>
+              );
+            })}
           </div>
         </section>
 
